@@ -1,0 +1,32 @@
+# Local course material and large model files
+*.zip
+*.npz
+*.npy
+*.csv
+/demo_data/
+/README.course.md
+/datasets/
+/openclip_teacher/
+
+# Local reports, personal details and exported results
+/report/
+/output/
+/results/
+/tmp/
+*.pdf
+*.log
+*.aux
+*.synctex.gz
+
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
